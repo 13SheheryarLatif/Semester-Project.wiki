@@ -28,5 +28,3 @@ The novelty of the project is that the app will send the location to the people 
 •	Implementation (20 to 10 May)  
 •	Testing (10 to 27 May)  
 
-**GitHub Link**  
-https://github.com/13SheheryarLatif/Semester-Project
